@@ -40,6 +40,11 @@ export default function Index() {
           <Text style={styles.linkText}>6. Profile</Text>
         </Pressable>
       </Link>
+      <Link href="/calc" asChild>
+        <Pressable style={styles.link}>
+          <Text style={styles.linkText}>7. คำนวณราคาสินค้า</Text>
+        </Pressable>
+      </Link>
     </View>
   );
 }
