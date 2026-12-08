@@ -1,5 +1,5 @@
 import { Link } from "expo-router";
-import { StyleSheet, Text, View, Pressable } from "react-native";
+import { StyleSheet, Text, View, Pressable, ScrollView } from "react-native";
 
 export default function Index() {
   return (
@@ -43,6 +43,11 @@ export default function Index() {
       <Link href="/calc" asChild>
         <Pressable style={styles.link}>
           <Text style={styles.linkText}>7. คำนวณราคาสินค้า</Text>
+        </Pressable>
+      </Link>
+      <Link href="/recipes" asChild>
+        <Pressable style={styles.link}>
+          <Text style={styles.linkText}>8. Recipes จาก API (FlatList)</Text>
         </Pressable>
       </Link>
     </View>
