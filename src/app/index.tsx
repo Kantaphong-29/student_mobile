@@ -52,7 +52,7 @@ export default function Index() {
       </Link>
       <Link href="/shop" asChild>
         <Pressable style={styles.link}>
-          <Text style={styles.linkText}>9. Shop (FlatList + useState)</Text>
+          <Text style={styles.linkText}>9. Shop </Text>
         </Pressable>
       </Link>
     </View>
