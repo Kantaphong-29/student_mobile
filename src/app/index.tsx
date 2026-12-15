@@ -50,6 +50,11 @@ export default function Index() {
           <Text style={styles.linkText}>8. Recipes จาก API (FlatList)</Text>
         </Pressable>
       </Link>
+      <Link href="/shop" asChild>
+        <Pressable style={styles.link}>
+          <Text style={styles.linkText}>9. Shop (FlatList + useState)</Text>
+        </Pressable>
+      </Link>
     </View>
   );
 }
